@@ -1,0 +1,6 @@
+{
+  "appId": "com.dronedelivery.app",
+  "appName": "DroneDelivery",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

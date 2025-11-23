@@ -384,8 +384,3 @@ net start MongoDB
 - Check `item.stock` trong database
 
 ---
-
-## 👥 Contributors
-
-- **Anh Triet** - [@anhtrietrop](https://github.com/anhtrietrop)
-- **Minh Thu** - [@Thuelsa](https://github.com/Thuelsa)
